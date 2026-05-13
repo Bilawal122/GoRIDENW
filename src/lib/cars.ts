@@ -1,0 +1,152 @@
+import type { Car } from "@/types/car";
+
+/**
+ * Fleet — single source of truth. Update prices/specs here.
+ * NOTE: prices are placeholders pending client confirmation.
+ * Photos are stand-in Wikimedia images — replace with the actual fleet's
+ * photos before launch (drop new files in /public/cars/).
+ */
+export const cars: Car[] = [
+  {
+    id: "prius",
+    name: "Toyota Prius",
+    shortName: "Prius",
+    category: "eco",
+    categoryLabel: "Eco Hybrid",
+    fuel: "Hybrid",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "65+ mpg",
+    pricePerWeek: 200,
+    deposit: 350,
+    image: "/cars/prius.jpg",
+    highlights: ["Unbeatable MPG", "Any-council ready", "Spacious boot"],
+    councils: ["TfL", "Rochdale", "Wolverhampton", "Sefton", "Knowsley"],
+    uberTier: "Uber X",
+    description:
+      "The workhorse of UK private hire. Bullet-proof Toyota reliability, hybrid efficiency, and seats you'll happily sit in for a 12-hour shift.",
+  },
+  {
+    id: "corolla",
+    name: "Toyota Corolla",
+    shortName: "Corolla",
+    category: "eco",
+    categoryLabel: "Eco Hybrid",
+    fuel: "Hybrid",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "60+ mpg",
+    pricePerWeek: 200,
+    deposit: 350,
+    image: "/cars/corolla.jpg",
+    highlights: ["Refined ride", "5-star NCAP", "Premium cabin"],
+    councils: ["TfL", "Rochdale", "Wolverhampton", "Sefton"],
+    uberTier: "Uber X",
+    description:
+      "A quieter, more refined Prius alternative. Same Toyota hybrid drivetrain in a sharper-looking saloon with a premium interior.",
+  },
+  {
+    id: "kona",
+    name: "Hyundai Kona Hybrid",
+    shortName: "Kona",
+    category: "eco",
+    categoryLabel: "Eco Hybrid",
+    fuel: "Hybrid",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "58 mpg",
+    pricePerWeek: 220,
+    deposit: 350,
+    image: "/cars/kona.jpg",
+    highlights: ["High driving position", "SUV comfort", "Loads of kit"],
+    councils: ["TfL", "Rochdale", "Wolverhampton"],
+    uberTier: "Uber X",
+    description:
+      "A crossover for drivers who want an SUV seat without the SUV running costs. Excellent visibility and tech-loaded cabin.",
+  },
+  {
+    id: "ioniq",
+    name: "Hyundai Ioniq",
+    shortName: "Ioniq",
+    category: "eco",
+    categoryLabel: "Eco Hybrid",
+    fuel: "Hybrid",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "62 mpg",
+    pricePerWeek: 220,
+    deposit: 350,
+    image: "/cars/ioniq.jpg",
+    highlights: ["Outstanding economy", "Smooth power", "Roomy rear"],
+    councils: ["TfL", "Rochdale", "Wolverhampton", "Sefton"],
+    uberTier: "Uber X",
+    description:
+      "A genuine Prius rival. Smooth hybrid drive, big boot, and one of the most economical cars on UK roads.",
+  },
+  {
+    id: "chr",
+    name: "Toyota C-HR",
+    shortName: "C-HR",
+    category: "comfort",
+    categoryLabel: "Uber Comfort",
+    fuel: "Hybrid",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "55 mpg",
+    pricePerWeek: 240,
+    deposit: 400,
+    image: "/cars/chr.jpg",
+    highlights: ["Comfort-tier ready", "Standout design", "Higher earnings"],
+    councils: ["TfL", "Rochdale", "Wolverhampton"],
+    uberTier: "Uber Comfort",
+    description:
+      "Step up to Uber Comfort rates. Sharper styling, higher seating, and the same Toyota hybrid heart you can rely on.",
+  },
+  {
+    id: "5-series",
+    name: "BMW 5 Series",
+    shortName: "5 Series",
+    category: "executive",
+    categoryLabel: "Executive",
+    fuel: "Diesel",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "50 mpg",
+    pricePerWeek: 350,
+    deposit: 600,
+    image: "/cars/5-series.jpg",
+    highlights: ["Uber Exec ready", "Premium leather", "Effortless cruise"],
+    councils: ["TfL", "Rochdale", "Wolverhampton"],
+    uberTier: "Uber Exec",
+    description:
+      "An executive saloon for premium fares. Soft leather, refined diesel, and the badge to justify the higher tier.",
+  },
+  {
+    id: "e-class",
+    name: "Mercedes E-Class",
+    shortName: "E-Class",
+    category: "executive",
+    categoryLabel: "Executive",
+    fuel: "Diesel",
+    transmission: "Automatic",
+    seats: 5,
+    mpg: "52 mpg",
+    pricePerWeek: 350,
+    deposit: 600,
+    image: "/cars/e-class.jpg",
+    highlights: ["Uber Exec ready", "Limousine comfort", "Three-pointed star"],
+    councils: ["TfL", "Rochdale", "Wolverhampton"],
+    uberTier: "Uber Exec",
+    description:
+      "The default executive private hire car for a reason. Quiet, comfortable, and instantly recognisable.",
+  },
+];
+
+export const carById = (id: string) => cars.find((c) => c.id === id);
+
+export const carCategories = [
+  { id: "all", label: "All cars" },
+  { id: "eco", label: "Eco Hybrid" },
+  { id: "comfort", label: "Uber Comfort" },
+  { id: "executive", label: "Executive" },
+] as const;

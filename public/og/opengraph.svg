@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD60A"/>
+      <stop offset="100%" stop-color="#E8B900"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Slanted plate logo motif -->
+  <g transform="translate(170, 200) skewX(-12)" font-family="Impact, 'Anton', sans-serif">
+    <rect x="0" y="0" width="640" height="60" fill="#0a0a0a"/>
+    <text x="320" y="44" font-size="34" fill="#ffffff" text-anchor="middle" letter-spacing="2">GO FURTHER WITH</text>
+
+    <rect x="0" y="65" width="800" height="160" fill="#0a0a0a"/>
+    <text x="400" y="185" font-size="135" fill="#FFD60A" text-anchor="middle" font-weight="bold">GO RIDE</text>
+
+    <rect x="40" y="232" width="720" height="56" fill="#FAFAF7" stroke="#0a0a0a" stroke-width="3"/>
+    <text x="400" y="270" font-size="28" fill="#0a0a0a" text-anchor="middle" letter-spacing="6">PRIVATE HIRE RENTAL</text>
+  </g>
+
+  <text x="600" y="560" font-family="'Inter', system-ui, sans-serif" font-size="22" fill="#0a0a0a" text-anchor="middle" letter-spacing="2">FROM £200/WEEK · ANY COUNCIL · INSURANCE INCLUDED · ROCHDALE, UK</text>
+</svg>
